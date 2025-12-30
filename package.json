@@ -1,0 +1,25 @@
+{
+  "name": "market-analysis",
+  "version": "1.0.0",
+  "description": "NIFTY 50 Sector Momentum Analysis Tool",
+  "main": "index.js",
+  "scripts": {
+    "fetch-stocks": "ts-node src/fetchStocks.ts",
+    "fetch-prices": "ts-node src/fetchPrices.ts",
+    "analyze": "ts-node src/analyze.ts",
+    "build": "tsc",
+    "start": "npm run build && node dist/fetchStocks.js && node dist/fetchPrices.js && node dist/analyze.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.0"
+  }
+}

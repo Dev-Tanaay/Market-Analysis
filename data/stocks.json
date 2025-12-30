@@ -1,0 +1,252 @@
+[
+  {
+    "symbol": "BAJAJ-AUTO",
+    "companyName": "Bajaj Auto Limited",
+    "sector": "2/3 Wheelers"
+  },
+  {
+    "symbol": "HINDALCO",
+    "companyName": "Hindalco Industries Limited",
+    "sector": "Aluminium"
+  },
+  {
+    "symbol": "SHRIRAMFIN",
+    "companyName": "Shriram Finance Limited",
+    "sector": "Non Banking Financial Company (NBFC)"
+  },
+  {
+    "symbol": "TATASTEEL",
+    "companyName": "Tata Steel Limited",
+    "sector": "Iron & Steel"
+  },
+  {
+    "symbol": "M&M",
+    "companyName": "Mahindra & Mahindra Limited",
+    "sector": "Passenger Cars & Utility Vehicles"
+  },
+  {
+    "symbol": "JSWSTEEL",
+    "companyName": "JSW Steel Limited",
+    "sector": "Iron & Steel"
+  },
+  {
+    "symbol": "BAJAJFINSV",
+    "companyName": "Bajaj Finserv Limited",
+    "sector": "Holding Company"
+  },
+  {
+    "symbol": "AXISBANK",
+    "companyName": "Axis Bank Limited",
+    "sector": "Private Sector Bank"
+  },
+  {
+    "symbol": "ADANIPORTS",
+    "companyName": "Adani Ports and Special Economic Zone Limited",
+    "sector": "Port & Port services"
+  },
+  {
+    "symbol": "BHARTIARTL",
+    "companyName": "Bharti Airtel Limited",
+    "sector": "Telecom - Cellular & Fixed line services"
+  },
+  {
+    "symbol": "SBIN",
+    "companyName": "State Bank of India",
+    "sector": "Public Sector Bank"
+  },
+  {
+    "symbol": "BEL",
+    "companyName": "Bharat Electronics Limited",
+    "sector": "Aerospace & Defense"
+  },
+  {
+    "symbol": "TMPV",
+    "companyName": "Tata Motors Passenger Vehicles Limited",
+    "sector": "Passenger Cars & Utility Vehicles"
+  },
+  {
+    "symbol": "ADANIENT",
+    "companyName": "Adani Enterprises Limited",
+    "sector": "Trading - Minerals"
+  },
+  {
+    "symbol": "MARUTI",
+    "companyName": "Maruti Suzuki India Limited",
+    "sector": "Passenger Cars & Utility Vehicles"
+  },
+  {
+    "symbol": "SBILIFE",
+    "companyName": "SBI Life Insurance Company Limited",
+    "sector": "Life Insurance"
+  },
+  {
+    "symbol": "LT",
+    "companyName": "Larsen & Toubro Limited",
+    "sector": "Civil Construction"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "companyName": "HDFC Bank Limited",
+    "sector": "Private Sector Bank"
+  },
+  {
+    "symbol": "ICICIBANK",
+    "companyName": "ICICI Bank Limited",
+    "sector": "Private Sector Bank"
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "companyName": "Sun Pharmaceutical Industries Limited",
+    "sector": "Pharmaceuticals"
+  },
+  {
+    "symbol": "TCS",
+    "companyName": "Tata Consultancy Services Limited",
+    "sector": "Computers - Software & Consulting"
+  },
+  {
+    "symbol": "WIPRO",
+    "companyName": "Wipro Limited",
+    "sector": "Computers - Software & Consulting"
+  },
+  {
+    "symbol": "HDFCLIFE",
+    "companyName": "HDFC Life Insurance Company Limited",
+    "sector": "Life Insurance"
+  },
+  {
+    "symbol": "GRASIM",
+    "companyName": "Grasim Industries Limited",
+    "sector": "Cement & Cement Products"
+  },
+  {
+    "symbol": "NTPC",
+    "companyName": "NTPC Limited",
+    "sector": "Power Generation"
+  },
+  {
+    "symbol": "HINDUNILVR",
+    "companyName": "Hindustan Unilever Limited",
+    "sector": "Diversified FMCG"
+  },
+  {
+    "symbol": "ONGC",
+    "companyName": "Oil & Natural Gas Corporation Limited",
+    "sector": "Oil Exploration & Production"
+  },
+  {
+    "symbol": "KOTAKBANK",
+    "companyName": "Kotak Mahindra Bank Limited",
+    "sector": "Private Sector Bank"
+  },
+  {
+    "symbol": "JIOFIN",
+    "companyName": "Jio Financial Services Limited",
+    "sector": "Investment Company"
+  },
+  {
+    "symbol": "TITAN",
+    "companyName": "Titan Company Limited",
+    "sector": "Gems Jewellery And Watches"
+  },
+  {
+    "symbol": "RELIANCE",
+    "companyName": "Reliance Industries Limited",
+    "sector": "Refineries & Marketing"
+  },
+  {
+    "symbol": "CIPLA",
+    "companyName": "Cipla Limited",
+    "sector": "Pharmaceuticals"
+  },
+  {
+    "symbol": "ITC",
+    "companyName": "ITC Limited",
+    "sector": "Diversified FMCG"
+  },
+  {
+    "symbol": "TRENT",
+    "companyName": "Trent Limited",
+    "sector": "Speciality Retail"
+  },
+  {
+    "symbol": "POWERGRID",
+    "companyName": "Power Grid Corporation of India Limited",
+    "sector": "Power - Transmission"
+  },
+  {
+    "symbol": "DRREDDY",
+    "companyName": "Dr. Reddy's Laboratories Limited",
+    "sector": "Pharmaceuticals"
+  },
+  {
+    "symbol": "HCLTECH",
+    "companyName": "HCL Technologies Limited",
+    "sector": "Computers - Software & Consulting"
+  },
+  {
+    "symbol": "TECHM",
+    "companyName": "Tech Mahindra Limited",
+    "sector": "Computers - Software & Consulting"
+  },
+  {
+    "symbol": "COALINDIA",
+    "companyName": "Coal India Limited",
+    "sector": "Coal"
+  },
+  {
+    "symbol": "NESTLEIND",
+    "companyName": "Nestle India Limited",
+    "sector": "Packaged Foods"
+  },
+  {
+    "symbol": "BAJFINANCE",
+    "companyName": "Bajaj Finance Limited",
+    "sector": "Non Banking Financial Company (NBFC)"
+  },
+  {
+    "symbol": "ASIANPAINT",
+    "companyName": "Asian Paints Limited",
+    "sector": "Paints"
+  },
+  {
+    "symbol": "ULTRACEMCO",
+    "companyName": "UltraTech Cement Limited",
+    "sector": "Cement & Cement Products"
+  },
+  {
+    "symbol": "INFY",
+    "companyName": "Infosys Limited",
+    "sector": "Computers - Software & Consulting"
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "companyName": "Apollo Hospitals Enterprise Limited",
+    "sector": "Hospital"
+  },
+  {
+    "symbol": "INDIGO",
+    "companyName": "InterGlobe Aviation Limited",
+    "sector": "Airline"
+  },
+  {
+    "symbol": "MAXHEALTH",
+    "companyName": "Max Healthcare Institute Limited",
+    "sector": "Hospital"
+  },
+  {
+    "symbol": "TATACONSUM",
+    "companyName": "TATA CONSUMER PRODUCTS LIMITED",
+    "sector": "Tea & Coffee"
+  },
+  {
+    "symbol": "EICHERMOT",
+    "companyName": "Eicher Motors Limited",
+    "sector": "2/3 Wheelers"
+  },
+  {
+    "symbol": "ETERNAL",
+    "companyName": "ETERNAL LIMITED",
+    "sector": "E-Retail/ E-Commerce"
+  }
+]

@@ -1,0 +1,702 @@
+[
+  {
+    "symbol": "BAJAJ-AUTO",
+    "companyName": "Bajaj Auto Limited",
+    "sector": "2/3 Wheelers",
+    "prices": [
+      9099,
+      9170,
+      9064.5,
+      9087,
+      9282
+    ],
+    "currentPrice": 9282,
+    "priceChange": 2.0112100230794594
+  },
+  {
+    "symbol": "HINDALCO",
+    "companyName": "Hindalco Industries Limited",
+    "sector": "Aluminium",
+    "prices": [
+      864.4500122070312,
+      864.4500122070312,
+      872.9000244140625,
+      865,
+      884.1500244140625
+    ],
+    "currentPrice": 884.1500244140625,
+    "priceChange": 2.278907042494575
+  },
+  {
+    "symbol": "SHRIRAMFIN",
+    "companyName": "Shriram Finance Limited",
+    "sector": "Non Banking Financial Company (NBFC)",
+    "prices": [
+      973.7000122070312,
+      973.7000122070312,
+      960.25,
+      955.5,
+      979.4000244140625
+    ],
+    "currentPrice": 979.4000244140625,
+    "priceChange": 0.5853971588345113
+  },
+  {
+    "symbol": "TATASTEEL",
+    "companyName": "Tata Steel Limited",
+    "sector": "Iron & Steel",
+    "prices": [
+      170.07000732421875,
+      170.07000732421875,
+      169.1199951171875,
+      172.3000030517578,
+      175.8000030517578
+    ],
+    "currentPrice": 175.8000030517578,
+    "priceChange": 3.369198259993892
+  },
+  {
+    "symbol": "M&M",
+    "companyName": "Mahindra & Mahindra Limited",
+    "sector": "Passenger Cars & Utility Vehicles",
+    "prices": [
+      3636.699951171875,
+      3636.699951171875,
+      3623.10009765625,
+      3592.10009765625,
+      3660.300048828125
+    ],
+    "currentPrice": 3660.300048828125,
+    "priceChange": 0.6489426670640014
+  },
+  {
+    "symbol": "JSWSTEEL",
+    "companyName": "JSW Steel Limited",
+    "sector": "Iron & Steel",
+    "prices": [
+      1091.300048828125,
+      1091.300048828125,
+      1094.4000244140625,
+      1092.5999755859375,
+      1111.5999755859375
+    ],
+    "currentPrice": 1111.5999755859375,
+    "priceChange": 1.8601599788812664
+  },
+  {
+    "symbol": "BAJAJFINSV",
+    "companyName": "Bajaj Finserv Limited",
+    "sector": "Holding Company",
+    "prices": [
+      2047.5999755859375,
+      2035.699951171875,
+      2017.5999755859375,
+      2012.0999755859375,
+      2026.4000244140625
+    ],
+    "currentPrice": 2026.4000244140625,
+    "priceChange": -1.0353560961441437
+  },
+  {
+    "symbol": "AXISBANK",
+    "companyName": "Axis Bank Limited",
+    "sector": "Private Sector Bank",
+    "prices": [
+      1226.300048828125,
+      1226.300048828125,
+      1228.199951171875,
+      1232,
+      1246
+    ],
+    "currentPrice": 1246,
+    "priceChange": 1.6064544065459867
+  },
+  {
+    "symbol": "ADANIPORTS",
+    "companyName": "Adani Ports and Special Economic Zone Limited",
+    "sector": "Port & Port services",
+    "prices": [
+      1494.300048828125,
+      1494.300048828125,
+      1487.0999755859375,
+      1454.4000244140625,
+      1461.199951171875
+    ],
+    "currentPrice": 1461.199951171875,
+    "priceChange": -2.215090448682518
+  },
+  {
+    "symbol": "BHARTIARTL",
+    "companyName": "Bharti Airtel Limited",
+    "sector": "Telecom - Cellular & Fixed line services",
+    "prices": [
+      2122.89990234375,
+      2123.699951171875,
+      2105.39990234375,
+      2081.60009765625,
+      2099.800048828125
+    ],
+    "currentPrice": 2099.800048828125,
+    "priceChange": -1.0881273059611534
+  },
+  {
+    "symbol": "SBIN",
+    "companyName": "State Bank of India",
+    "sector": "Public Sector Bank",
+    "prices": [
+      968.9500122070312,
+      968.9500122070312,
+      966.2999877929688,
+      965.0499877929688,
+      973.4500122070312
+    ],
+    "currentPrice": 973.4500122070312,
+    "priceChange": 0.46442024287198264
+  },
+  {
+    "symbol": "BEL",
+    "companyName": "Bharat Electronics Limited",
+    "sector": "Aerospace & Defense",
+    "prices": [
+      400,
+      400,
+      398.45001220703125,
+      393.25,
+      393.29998779296875
+    ],
+    "currentPrice": 393.29998779296875,
+    "priceChange": -1.6750030517578125
+  },
+  {
+    "symbol": "TMPV",
+    "companyName": "Tata Motors Passenger Vehicles Limited",
+    "sector": "Passenger Cars & Utility Vehicles",
+    "prices": [
+      363.25,
+      359.20001220703125,
+      358.79998779296875,
+      358.6000061035156,
+      361.75
+    ],
+    "currentPrice": 361.75,
+    "priceChange": -0.41293874741913283
+  },
+  {
+    "symbol": "ADANIENT",
+    "companyName": "Adani Enterprises Limited",
+    "sector": "Trading - Minerals",
+    "prices": [
+      2222.699951171875,
+      2222.699951171875,
+      2229.89990234375,
+      2203.199951171875,
+      2214.699951171875
+    ],
+    "currentPrice": 2214.699951171875,
+    "priceChange": -0.3599226245441791
+  },
+  {
+    "symbol": "MARUTI",
+    "companyName": "Maruti Suzuki India Limited",
+    "sector": "Passenger Cars & Utility Vehicles",
+    "prices": [
+      16703,
+      16703,
+      16596,
+      16542,
+      16647
+    ],
+    "currentPrice": 16647,
+    "priceChange": -0.3352691133329342
+  },
+  {
+    "symbol": "SBILIFE",
+    "companyName": "SBI Life Insurance Company Limited",
+    "sector": "Life Insurance",
+    "prices": [
+      2024.800048828125,
+      2025.4000244140625,
+      2019.0999755859375,
+      2009.800048828125,
+      1995.5
+    ],
+    "currentPrice": 1995.5,
+    "priceChange": -1.447058876015077
+  },
+  {
+    "symbol": "LT",
+    "companyName": "Larsen & Toubro Limited",
+    "sector": "Civil Construction",
+    "prices": [
+      4053.60009765625,
+      4053.60009765625,
+      4047.300048828125,
+      4038.699951171875,
+      4052
+    ],
+    "currentPrice": 4052,
+    "priceChange": -0.03947349560148175
+  },
+  {
+    "symbol": "HDFCBANK",
+    "companyName": "HDFC Bank Limited",
+    "sector": "Private Sector Bank",
+    "prices": [
+      997.2000122070312,
+      997.2000122070312,
+      992.0999755859375,
+      991.7000122070312,
+      990.9000244140625
+    ],
+    "currentPrice": 990.9000244140625,
+    "priceChange": -0.6317677212042385
+  },
+  {
+    "symbol": "ICICIBANK",
+    "companyName": "ICICI Bank Limited",
+    "sector": "Private Sector Bank",
+    "prices": [
+      1363,
+      1359.800048828125,
+      1350.4000244140625,
+      1343.300048828125,
+      1342.5
+    ],
+    "currentPrice": 1342.5,
+    "priceChange": -1.504035216434336
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "companyName": "Sun Pharmaceutical Industries Limited",
+    "sector": "Pharmaceuticals",
+    "prices": [
+      1737,
+      1737,
+      1719.5,
+      1717.199951171875,
+      1720.199951171875
+    ],
+    "currentPrice": 1720.199951171875,
+    "priceChange": -0.9671876124424295
+  },
+  {
+    "symbol": "TCS",
+    "companyName": "Tata Consultancy Services Limited",
+    "sector": "Computers - Software & Consulting",
+    "prices": [
+      3319,
+      3319,
+      3280,
+      3251.5,
+      3246.800048828125
+    ],
+    "currentPrice": 3246.800048828125,
+    "priceChange": -2.175352551126092
+  },
+  {
+    "symbol": "WIPRO",
+    "companyName": "Wipro Limited",
+    "sector": "Computers - Software & Consulting",
+    "prices": [
+      268.05999755859375,
+      268.05999755859375,
+      266.29998779296875,
+      264.239990234375,
+      263.6499938964844
+    ],
+    "currentPrice": 263.6499938964844,
+    "priceChange": -1.6451554511207576
+  },
+  {
+    "symbol": "HDFCLIFE",
+    "companyName": "HDFC Life Insurance Company Limited",
+    "sector": "Life Insurance",
+    "prices": [
+      755.3499755859375,
+      755.3499755859375,
+      748.4500122070312,
+      746.4500122070312,
+      743
+    ],
+    "currentPrice": 743,
+    "priceChange": -1.6350004613897577
+  },
+  {
+    "symbol": "GRASIM",
+    "companyName": "Grasim Industries Limited",
+    "sector": "Cement & Cement Products",
+    "prices": [
+      2826.89990234375,
+      2826.89990234375,
+      2817.699951171875,
+      2842.39990234375,
+      2841.699951171875
+    ],
+    "currentPrice": 2841.699951171875,
+    "priceChange": 0.5235434341291834
+  },
+  {
+    "symbol": "NTPC",
+    "companyName": "NTPC Limited",
+    "sector": "Power Generation",
+    "prices": [
+      322.54998779296875,
+      322.54998779296875,
+      324.1000061035156,
+      325.5,
+      324.8999938964844
+    ],
+    "currentPrice": 324.8999938964844,
+    "priceChange": 0.7285711339180068
+  },
+  {
+    "symbol": "HINDUNILVR",
+    "companyName": "Hindustan Unilever Limited",
+    "sector": "Diversified FMCG",
+    "prices": [
+      2282.199951171875,
+      2282.199951171875,
+      2285.39990234375,
+      2293.300048828125,
+      2290.199951171875
+    ],
+    "currentPrice": 2290.199951171875,
+    "priceChange": 0.35053896114107447
+  },
+  {
+    "symbol": "ONGC",
+    "companyName": "Oil & Natural Gas Corporation Limited",
+    "sector": "Oil Exploration & Production",
+    "prices": [
+      233.77000427246094,
+      233.77000427246094,
+      234.52999877929688,
+      234.82000732421875,
+      234.67999267578125
+    ],
+    "currentPrice": 234.67999267578125,
+    "priceChange": 0.38926653834497654
+  },
+  {
+    "symbol": "KOTAKBANK",
+    "companyName": "Kotak Mahindra Bank Limited",
+    "sector": "Private Sector Bank",
+    "prices": [
+      2163.699951171875,
+      2163.699951171875,
+      2164.199951171875,
+      2158.60009765625,
+      2152.699951171875
+    ],
+    "currentPrice": 2152.699951171875,
+    "priceChange": -0.5083884202170602
+  },
+  {
+    "symbol": "JIOFIN",
+    "companyName": "Jio Financial Services Limited",
+    "sector": "Investment Company",
+    "prices": [
+      298.70001220703125,
+      298.8999938964844,
+      296.95001220703125,
+      293.95001220703125,
+      292.5
+    ],
+    "currentPrice": 292.5,
+    "priceChange": -2.0756652004198695
+  },
+  {
+    "symbol": "TITAN",
+    "companyName": "Titan Company Limited",
+    "sector": "Gems Jewellery And Watches",
+    "prices": [
+      3909.300048828125,
+      3909.300048828125,
+      3992,
+      3983.699951171875,
+      3974.10009765625
+    ],
+    "currentPrice": 3974.10009765625,
+    "priceChange": 1.6575869853619922
+  },
+  {
+    "symbol": "RELIANCE",
+    "companyName": "Reliance Industries Limited",
+    "sector": "Refineries & Marketing",
+    "prices": [
+      1570.699951171875,
+      1558.199951171875,
+      1559.199951171875,
+      1545.5999755859375,
+      1539.800048828125
+    ],
+    "currentPrice": 1539.800048828125,
+    "priceChange": -1.9672695807175684
+  },
+  {
+    "symbol": "CIPLA",
+    "companyName": "Cipla Limited",
+    "sector": "Pharmaceuticals",
+    "prices": [
+      1500.699951171875,
+      1496.300048828125,
+      1506,
+      1494,
+      1492.5
+    ],
+    "currentPrice": 1492.5,
+    "priceChange": -0.5464084386403675
+  },
+  {
+    "symbol": "ITC",
+    "companyName": "ITC Limited",
+    "sector": "Diversified FMCG",
+    "prices": [
+      406.6000061035156,
+      406.6000061035156,
+      404.1499938964844,
+      402.6000061035156,
+      400.6000061035156
+    ],
+    "currentPrice": 400.6000061035156,
+    "priceChange": -1.4756517240367355
+  },
+  {
+    "symbol": "TRENT",
+    "companyName": "Trent Limited",
+    "sector": "Speciality Retail",
+    "prices": [
+      4189.39990234375,
+      4289.60009765625,
+      4285.2998046875,
+      4226,
+      4207.7001953125
+    ],
+    "currentPrice": 4207.7001953125,
+    "priceChange": 0.43682373121057133
+  },
+  {
+    "symbol": "POWERGRID",
+    "companyName": "Power Grid Corporation of India Limited",
+    "sector": "Power - Transmission",
+    "prices": [
+      268.04998779296875,
+      268.04998779296875,
+      265.45001220703125,
+      260.6000061035156,
+      260.3500061035156
+    ],
+    "currentPrice": 260.3500061035156,
+    "priceChange": -2.872591695620702
+  },
+  {
+    "symbol": "DRREDDY",
+    "companyName": "Dr. Reddy's Laboratories Limited",
+    "sector": "Pharmaceuticals",
+    "prices": [
+      1265.800048828125,
+      1265.800048828125,
+      1269.300048828125,
+      1268.5999755859375,
+      1265.800048828125
+    ],
+    "currentPrice": 1265.800048828125,
+    "priceChange": 0
+  },
+  {
+    "symbol": "HCLTECH",
+    "companyName": "HCL Technologies Limited",
+    "sector": "Computers - Software & Consulting",
+    "prices": [
+      1679.9000244140625,
+      1674.699951171875,
+      1660.9000244140625,
+      1630.800048828125,
+      1615.199951171875
+    ],
+    "currentPrice": 1615.199951171875,
+    "priceChange": -3.8514240313053416
+  },
+  {
+    "symbol": "TECHM",
+    "companyName": "Tech Mahindra Limited",
+    "sector": "Computers - Software & Consulting",
+    "prices": [
+      1633,
+      1631.5,
+      1612.300048828125,
+      1612.4000244140625,
+      1604.5999755859375
+    ],
+    "currentPrice": 1604.5999755859375,
+    "priceChange": -1.73913192982624
+  },
+  {
+    "symbol": "COALINDIA",
+    "companyName": "Coal India Limited",
+    "sector": "Coal",
+    "prices": [
+      402.3500061035156,
+      402.3500061035156,
+      402.1499938964844,
+      400.6499938964844,
+      398
+    ],
+    "currentPrice": 398,
+    "priceChange": -1.0811497545737494
+  },
+  {
+    "symbol": "NESTLEIND",
+    "companyName": "Nestle India Limited",
+    "sector": "Packaged Foods",
+    "prices": [
+      1259.699951171875,
+      1259.699951171875,
+      1272.5999755859375,
+      1280,
+      1274.0999755859375
+    ],
+    "currentPrice": 1274.0999755859375,
+    "priceChange": 1.1431312988991094
+  },
+  {
+    "symbol": "BAJFINANCE",
+    "companyName": "Bajaj Finance Limited",
+    "sector": "Non Banking Financial Company (NBFC)",
+    "prices": [
+      1011.7000122070312,
+      1011.7000122070312,
+      1000,
+      998,
+      989.2999877929688
+    ],
+    "currentPrice": 989.2999877929688,
+    "priceChange": -2.214097473933669
+  },
+  {
+    "symbol": "ASIANPAINT",
+    "companyName": "Asian Paints Limited",
+    "sector": "Paints",
+    "prices": [
+      2807.800048828125,
+      2785.5,
+      2746.5,
+      2775.39990234375,
+      2758.300048828125
+    ],
+    "currentPrice": 2758.300048828125,
+    "priceChange": -1.762946048122605
+  },
+  {
+    "symbol": "ULTRACEMCO",
+    "companyName": "UltraTech Cement Limited",
+    "sector": "Cement & Cement Products",
+    "prices": [
+      11678,
+      11764,
+      11794,
+      11799,
+      11705
+    ],
+    "currentPrice": 11705,
+    "priceChange": 0.23120397328309644
+  },
+  {
+    "symbol": "INFY",
+    "companyName": "Infosys Limited",
+    "sector": "Computers - Software & Consulting",
+    "prices": [
+      1663.4000244140625,
+      1663.4000244140625,
+      1656.0999755859375,
+      1644.699951171875,
+      1621.5999755859375
+    ],
+    "currentPrice": 1621.5999755859375,
+    "priceChange": -2.5129282322121638
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "companyName": "Apollo Hospitals Enterprise Limited",
+    "sector": "Hospital",
+    "prices": [
+      7172,
+      7172,
+      7156,
+      7084.5,
+      6990
+    ],
+    "currentPrice": 6990,
+    "priceChange": -2.5376464026770775
+  },
+  {
+    "symbol": "INDIGO",
+    "companyName": "InterGlobe Aviation Limited",
+    "sector": "Airline",
+    "prices": [
+      5157,
+      5081.5,
+      5074,
+      5085.5,
+      5018
+    ],
+    "currentPrice": 5018,
+    "priceChange": -2.6953655225906537
+  },
+  {
+    "symbol": "MAXHEALTH",
+    "companyName": "Max Healthcare Institute Limited",
+    "sector": "Hospital",
+    "prices": [
+      1081.4000244140625,
+      1081.4000244140625,
+      1074.300048828125,
+      1064.0999755859375,
+      1040.800048828125
+    ],
+    "currentPrice": 1040.800048828125,
+    "priceChange": -3.7543901118308076
+  },
+  {
+    "symbol": "TATACONSUM",
+    "companyName": "TATA CONSUMER PRODUCTS LIMITED",
+    "sector": "Tea & Coffee",
+    "prices": [
+      1179.199951171875,
+      1179.199951171875,
+      1175.699951171875,
+      1195.199951171875,
+      1179
+    ],
+    "currentPrice": 1179,
+    "priceChange": -0.016956511207135896
+  },
+  {
+    "symbol": "EICHERMOT",
+    "companyName": "Eicher Motors Limited",
+    "sector": "2/3 Wheelers",
+    "prices": [
+      7303,
+      7312.5,
+      7324,
+      7272,
+      7192.5
+    ],
+    "currentPrice": 7192.5,
+    "priceChange": -1.5130768177461318
+  },
+  {
+    "symbol": "ETERNAL",
+    "companyName": "ETERNAL LIMITED",
+    "sector": "E-Retail/ E-Commerce",
+    "prices": [
+      284.3500061035156,
+      284.8500061035156,
+      281.75,
+      282.8500061035156,
+      277.1000061035156
+    ],
+    "currentPrice": 277.1000061035156,
+    "priceChange": -2.5496746419483767
+  }
+]
