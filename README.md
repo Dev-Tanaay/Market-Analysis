@@ -22,7 +22,7 @@ npm install && npm start
 ## Installation
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Dev-Tanaay/Market-Analysis
 cd market-analysis
 npm install
 ```
