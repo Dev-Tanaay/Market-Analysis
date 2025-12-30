@@ -1,7 +1,3 @@
-/**
- * Code 2: Fetch Historical Prices for NIFTY 50 Stocks
- * Fetches last 5 trading sessions closing prices from Yahoo Finance
- */
 
 import axios from 'axios';
 import * as fs from 'fs';
@@ -24,7 +20,6 @@ interface PriceData {
 
 // Yahoo Finance API for historical data
 async function fetchHistoricalPrices(symbol: string): Promise<number[]> {
-    // Convert NSE symbol to Yahoo Finance format (.NS suffix for NSE stocks)
     const yahooSymbol = `${symbol}.NS`;
 
     // Calculate date range (last 10 days to ensure we get 5 trading days)
@@ -58,7 +53,7 @@ async function fetchHistoricalPrices(symbol: string): Promise<number[]> {
 }
 
 async function main(): Promise<void> {
-    // Read stocks from Code 1 output
+    // Reading stocks from JSON file
     const stocksPath = path.join(__dirname, '..', 'data', 'stocks.json');
 
     if (!fs.existsSync(stocksPath)) {
@@ -99,11 +94,10 @@ async function main(): Promise<void> {
             failCount++;
         }
 
-        // Small delay to avoid rate limiting
         await new Promise(resolve => setTimeout(resolve, 200));
     }
 
-    // Save to JSON file
+    // Saving to JSON file
     const outputPath = path.join(__dirname, '..', 'data', 'prices.json');
     fs.writeFileSync(outputPath, JSON.stringify(priceData, null, 2));
 

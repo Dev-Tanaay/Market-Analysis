@@ -1,7 +1,3 @@
-/**
- * Code 1: Fetch NIFTY 50 Stocks with Sector Information
- * Scrapes NIFTY 50 constituents from NSE India API
- */
 
 import axios from 'axios';
 import * as fs from 'fs';
@@ -29,7 +25,6 @@ async function fetchNifty50Stocks(): Promise<Stock[]> {
     console.log('Fetching NIFTY 50 stocks from NSE India...\n');
 
     try {
-        // NSE requires specific headers to allow API access
         const response = await axios.get(NSE_API_URL, {
             headers: {
                 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
@@ -87,7 +82,7 @@ async function main(): Promise<void> {
     try {
         const stocks = await fetchNifty50Stocks();
 
-        // Save to JSON file
+        // Saving JSON file
         const outputDir = path.join(__dirname, '..', 'data');
         if (!fs.existsSync(outputDir)) {
             fs.mkdirSync(outputDir, { recursive: true });

@@ -1,8 +1,3 @@
-/**
- * Sector Momentum Analysis
- * Calculates average percentage price change per sector
- * and outputs ranked list in descending order
- */
 
 import * as fs from 'fs';
 import * as path from 'path';
@@ -47,14 +42,14 @@ function analyzeSectorMomentum(priceData: PriceData[]): SectorAnalysis[] {
         };
     });
 
-    // Sort by average change in descending order
+    // Sort in descending order
     sectorAnalysis.sort((a, b) => b.averageChange - a.averageChange);
 
     return sectorAnalysis;
 }
 
 function main(): void {
-    // Read price data from Code 2 output
+    // Reading price data from JSON file
     const pricesPath = path.join(__dirname, '..', 'data', 'prices.json');
 
     if (!fs.existsSync(pricesPath)) {
@@ -67,7 +62,6 @@ function main(): void {
 
     const sectorAnalysis = analyzeSectorMomentum(priceData);
 
-    // Output in required format
     sectorAnalysis.forEach((sector) => {
         console.log(`Sector: ${sector.sector}, Average Price Change: ${sector.averageChange.toFixed(2)}%`);
     });
